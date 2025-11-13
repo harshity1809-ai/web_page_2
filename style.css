@@ -1,0 +1,77 @@
+div{
+    padding: 10px;
+}
+.count{
+    height:auto;
+    width:auto;
+    border: 2px solid red;
+    display: grid;
+    /* grid-template-ra: 200px 200px 200px; */
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px 20px;
+    background-color: blue;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    animation-name: myAnimation;
+    animation-duration: 4s;
+}
+@keyframes myAnimation{
+    0% {background-color: blue; padding: 5px;}
+    25% {background-color: red; padding: 10px;}
+    50% {background-color: orange; padding: 15px;}
+    75% {background-color: brown; padding: 10px;}
+    100% {background-color: blue; padding: 5px;}
+    50% {background-color: blue; padding: 5px;}
+}
+.one{
+    background-color: white;
+    
+    border-radius: 10px;
+}
+.two{
+    background-color: white;
+    
+    border-radius: 10px;
+}
+.three{
+    background-color: white;
+    
+    border-radius: 10px;
+}
+.four{
+    border-radius: 10px;
+    background-color: white;
+    
+}
+.five{
+    border-radius: 10px;
+    background-color: white;
+}
+.six{
+    border-radius: 10px;
+    background-color: white;
+    
+}
+.seven{
+    border-radius: 10px;
+    background-color: white;
+    
+}
+.eight{
+    border-radius: 10px;
+    background-color:white;
+    
+}
+.nine{
+    border-radius: 10px;
+    background-color: white;
+}
+.one_price{
+    color: red;
+    position: relative;
+    bottom: 140px;
+    left:400px;
+    font-size: 20px;
+    font-weight: 700;
+}
